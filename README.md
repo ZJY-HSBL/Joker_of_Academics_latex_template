@@ -1,13 +1,13 @@
 # Joker of Academics LaTeX Template
 
-Joker of Academics 官方 LaTeX 模板，提供中文与英文两个独立版本。
+Joker of Academics LaTeX 模板，中英文版本分开存放。
 
 ## Templates
 
 - `Joker_of_Academics_latex_template_CN/`：中文模板。
 - `Joker_of_Academics_latex_template_EN/`：英文模板。
 
-每个目录保留源文件、参考文献文件、模板资源与编译后的 PDF 预览；LaTeX 中间构建产物不进入版本库。
+各目录包含 LaTeX 源文件、参考文献、模板资源和 PDF 预览。
 
 ## Build
 
